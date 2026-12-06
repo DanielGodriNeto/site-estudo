@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Film Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN FORM -->
+  <div id="loginBox">
+    <h2>Login</h2>
+    <input id="username" placeholder="username"><br><br>
+    <input id="password" type="password" placeholder="password"><br><br>
+    <button onclick="login()">Log in</button>
+    <p id="errorText" style="color:red;"></p>
+  </div>
+
+  <!-- FILM TABLE (hidden until login) -->
+  <div id="filmBox" style="display:none;">
+    <h2>Films</h2>
+    <table>
+      <tr><th>Name</th><th>Year</th><th>Score</th></tr>
+      <tbody id="filmRows"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
